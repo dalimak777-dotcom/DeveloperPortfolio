@@ -1,52 +1,61 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Dalima Sharma | Developer Portfolio</title>
-  <style>
-    :root { color-scheme: light; --ink:#172033; --muted:#5b6475; --accent:#5b5bd6; --panel:#fff; }
-    * { box-sizing:border-box; }
-    body { margin:0; font:16px/1.6 system-ui,-apple-system,Segoe UI,sans-serif; color:var(--ink); background:#f4f6fb; }
-    header { padding:4rem 1.25rem; color:white; background:linear-gradient(125deg,#20244f,#5b5bd6); }
-    .wrap { width:min(960px,92%); margin:auto; }
-    h1 { margin:0 0 .5rem; font-size:clamp(2rem,6vw,3.5rem); }
-    header p { margin:.25rem 0; }
-    main { padding:2rem 0 4rem; }
-    section, .project { background:var(--panel); border-radius:16px; padding:1.5rem; margin:1rem 0; box-shadow:0 8px 28px #20244f0d; }
-    h2 { margin-top:0; }
-    .tags { display:flex; flex-wrap:wrap; gap:.6rem; }
-    .tag { background:#ececff; color:#35358b; border-radius:999px; padding:.35rem .8rem; }
-    a { color:var(--accent); font-weight:600; }
-    footer { color:var(--muted); text-align:center; padding:1rem; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dalima Sharma | Developer Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#EEF2F6;--ink:#14213D;--muted:#4A5873;--accent:#2F5BEA;--line:#C9D3E0;--card:#FFFFFF}
+@media (prefers-color-scheme:dark){:root{--bg:#10192B;--ink:#E8EEF8;--muted:#9FB0CC;--accent:#7FA2FF;--line:#2A3A58;--card:#16223A}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Source Serif 4",Georgia,serif;font-size:1.05rem;line-height:1.65}
+a{color:var(--accent)}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+header,main,footer{max-width:720px;margin:0 auto;padding:0 1.25rem}
+header{padding-top:4rem;padding-bottom:2rem;border-bottom:2px solid var(--ink)}
+h1{font-family:"Space Grotesk",system-ui,sans-serif;font-size:clamp(2.6rem,9vw,4.2rem);line-height:1.02;margin:0 0 .75rem;letter-spacing:-.02em}
+.sub{font-family:"Space Grotesk",system-ui,sans-serif;color:var(--muted);margin:0;font-size:1.1rem}
+h2{font-family:"Space Grotesk",system-ui,sans-serif;font-size:1.4rem;margin:2.5rem 0 .75rem}
+.skills{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:.5rem}
+.skills li{font-family:"Space Grotesk",system-ui,sans-serif;font-size:.95rem;padding:.3rem .75rem;border:1.5px solid var(--ink);border-radius:999px}
+.project{background:var(--card);border:1.5px solid var(--line);border-left:6px solid var(--accent);padding:1.1rem 1.25rem;border-radius:4px}
+.project h3{font-family:"Space Grotesk",system-ui,sans-serif;margin:0 0 .4rem;font-size:1.15rem}
+.project p{margin:0 0 .6rem}
+footer{padding-top:2rem;padding-bottom:3rem;color:var(--muted);font-size:.9rem}
+</style>
 </head>
 <body>
-  <header><div class="wrap">
-    <h1>Dalima Sharma</h1>
-    <p>B.Tech CSE (Robotics and AI) · K.R. Mangalam University</p>
-    <p>Batch: <strong>[Add your batch / graduation year]</strong></p>
-  </div></header>
-  <main class="wrap">
-    <section><h2>About Me</h2>
-      <p>I am a first-semester Computer Science student specialising in Robotics and AI. I am building a strong foundation in programming, Linux, version control and practical technology projects, while exploring full-stack development.</p>
-    </section>
-    <section><h2>Skills</h2>
-      <div class="tags"><span class="tag">Python fundamentals</span><span class="tag">Linux</span><span class="tag">Git &amp; GitHub</span><span class="tag">HTML</span><span class="tag">Bash</span><span class="tag">Arduino basics</span></div>
-      <p><small>Update this list as your skills develop and only claim skills you can demonstrate.</small></p>
-    </section>
-    <section><h2>Projects</h2>
-      <article class="project">
-        <h3>DeveloperPortfolio</h3>
-        <p>A semester capstone documenting Linux system information, Bash automation, REST API interaction, and my learning roadmap.</p>
-        <a href="https://github.com/dalimak777-dotcom/DeveloperPortfolio">View on GitHub</a>
-      </article>
-    </section>
-    <section><h2>Contact</h2>
-      <p>GitHub: <a href="https://github.com/dalimak777-dotcom">github.com/dalimak777-dotcom</a></p>
-      <p>LinkedIn: <a href="[ADD-LINKEDIN-URL]">Add your LinkedIn profile URL</a></p>
-    </section>
-  </main>
-  <footer>© 2026 Dalima Sharma</footer>
+<header>
+  <h1>Dalima Sharma</h1>
+  <p class="sub">B.Tech CSE (AI &amp; Robotics), K.R. Mangalam University, Batch of 2030</p>
+</header>
+<main>
+  <section>
+    <h2>About me</h2>
+    <p>I am a first-year B.Tech student specialising in AI and Robotics. This semester I learned the Linux command line, Bash scripting, Git and GitHub, and how to work with REST APIs. I am building on these foundations toward projects in AI and robotics.</p>
+  </section>
+  <section>
+    <h2>Skills</h2>
+    <ul class="skills">
+      <li>Linux</li><li>Bash</li><li>Git</li><li>GitHub</li><li>REST APIs</li><li>curl</li><li>jq</li><li>Markdown</li>
+    </ul>
+  </section>
+  <section>
+    <h2>Projects</h2>
+    <div class="project">
+      <h3>DeveloperPortfolio</h3>
+      <p>A semester capstone with Linux system documentation, Bash automation scripts, API data retrieval, and a personal roadmap and resume.</p>
+      <a href="https://github.com/dalimak777-dotcom/DeveloperPortfolio">View on GitHub</a>
+    </div>
+  </section>
+  <section>
+    <h2>Contact</h2>
+    <p><a href="https://github.com/dalimak777-dotcom">GitHub</a> and <a href="YOUR-LINKEDIN-URL">LinkedIn</a></p>
+  </section>
+</main>
+<footer>Dalima Sharma, K.R. Mangalam University</footer>
 </body>
 </html>

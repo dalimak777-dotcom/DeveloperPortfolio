@@ -1,25 +1,19 @@
 # DeveloperPortfolio
 
-A semester-wise technical portfolio documenting my learning and practical work as a B.Tech CSE (Robotics and AI) student at K.R. Mangalam University.
+Beginner Developer Ecosystem Portfolio by **Dalima Sharma** (Roll No. 2601630004), B.Tech CSE (AI & Robotics), K.R. Mangalam University, batch of 2030.
 
 ## Sections
-- [Linux](Linux/) — workstation profile, Linux command outputs, and binary representation
-- [ShellScripts](ShellScripts/) — Bash automation scripts and captured output
-- [API](API/) — GitHub and JSONPlaceholder API responses and notes
-- [Portfolio](Portfolio/) — technical resume and learning roadmap
-- [Screenshots](Screenshots/) — evidence captured during live demonstrations
+1. **Linux/**: system profile, binary conversions, and command outputs
+2. **ShellScripts/**: sysinfo.sh and backup.sh
+3. **API/**: GitHub and JSONPlaceholder API responses with a summary
+4. **Portfolio/**: resume, learning roadmap, and profile evidence
 
-## About
-**Dalima Sharma**  
-B.Tech CSE (Robotics and AI), Semester 1  
-K.R. Mangalam University
-
+## Links
 - GitHub: https://github.com/dalimak777-dotcom
-- LinkedIn: [Add your LinkedIn profile URL]
+- LinkedIn: YOUR-LINKEDIN-URL
+- Website: https://dalimak777-dotcom.github.io/DeveloperPortfolio/
 
 ## Screenshots
-- Backup demonstration: `Screenshots/backup_demo.png`
-- GitHub profile: `Screenshots/github_profile.png`
-- LinkedIn profile: `Screenshots/linkedin_profile.png`
-
-> Replace placeholders with your real workstation details and profile links. Capture your own screenshots and API responses; do not submit sample or fabricated evidence.
+![Backup demo](Screenshots/backup_demo.png)
+![GitHub profile](Screenshots/github_profile.png)
+![LinkedIn profile](Screenshots/linkedin_profile.png)
