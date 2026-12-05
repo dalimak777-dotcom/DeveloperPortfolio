@@ -1,43 +1,43 @@
-# System Profile
+# System Profile — Dalima Sharma (2601630004)
 
-## Hardware Specifications
+## Hardware & OS Specifications
+
+Fill each value from your own terminal output.
 
 | Component | Specification |
-|---|---|
-| CPU Model | AMD Ryzen 7 170 with Radeon Graphics |
-| CPU Cores | 8 |
-| Logical Processors | 16 |
-| Total RAM | 15.32 GB |
-| Available RAM | 6.8 GB |
-| Primary Storage | 476.94 GB SSD |
-| Operating System | Windows 10 Home Single Language |
-| Windows Version | 2009 |
-| OS Build | 26300 |
+|-----------|---------------|
+| CPU Model Name | (from lscpu) |
+| CPU Cores | (from lscpu) |
+| Total RAM | (from free -h) |
+| Available RAM | (from free -h) |
+| Primary Storage (size and SSD/HDD) | (from lsblk; ROTA=0 means SSD, 1 means HDD) |
+| Operating System | (from /etc/os-release or uname -a) |
+| Kernel Version | (from uname -a) |
 
 ## Binary Number Representation
 
-### Decimal 75 to Binary
+### Decimal 75 to binary (repeated division by 2)
 
-| Division | Remainder |
-|---|---|
-| 75 ÷ 2 = 37 | 1 |
-| 37 ÷ 2 = 18 | 1 |
-| 18 ÷ 2 = 9 | 0 |
-| 9 ÷ 2 = 4 | 1 |
-| 4 ÷ 2 = 2 | 0 |
-| 2 ÷ 2 = 1 | 0 |
-| 1 ÷ 2 = 0 | 1 |
+| Step | Division | Quotient | Remainder |
+|------|----------|----------|-----------|
+| 1 | 75 ÷ 2 | 37 | 1 |
+| 2 | 37 ÷ 2 | 18 | 1 |
+| 3 | 18 ÷ 2 | 9 | 0 |
+| 4 | 9 ÷ 2 | 4 | 1 |
+| 5 | 4 ÷ 2 | 2 | 0 |
+| 6 | 2 ÷ 2 | 1 | 0 |
+| 7 | 1 ÷ 2 | 0 | 1 |
 
-Reading remainders from bottom to top:
+Reading the remainders from bottom to top: **75 (decimal) = 1001011 (binary)**.
 
-75 = 1001011 (binary)
+### Binary 110101 to decimal (positional weights)
 
-### Binary 110101 to Decimal
+| Bit | 1 | 1 | 0 | 1 | 0 | 1 |
+|-----|---|---|---|---|---|---|
+| Weight | 2⁵ = 32 | 2⁴ = 16 | 2³ = 8 | 2² = 4 | 2¹ = 2 | 2⁰ = 1 |
 
-= 1×32 + 1×16 + 0×8 + 1×4 + 0×2 + 1×1
+32 + 16 + 0 + 4 + 0 + 1 = **53**, so **110101 (binary) = 53 (decimal)**.
 
-= 32 + 16 + 4 + 1
+### Why binary?
 
-= 53
-
-Computers use binary because their electronic circuits can reliably represent two states: ON and OFF.
+Computers use binary because their circuits have two reliable states, on and off, which map directly to 1 and 0.
