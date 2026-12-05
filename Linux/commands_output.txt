@@ -1,0 +1,12 @@
+Linux command outputs
+
+Status: Pending execution in a Linux environment.
+
+Required commands:
+1. ls -la ~
+2. ps aux | head -10
+3. df -h
+4. free -h
+
+Note: Linux was not successfully installed on this workstation.
+Actual Linux command outputs have not yet been collected.
