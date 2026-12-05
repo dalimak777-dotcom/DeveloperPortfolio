@@ -1,0 +1,20 @@
+==============================================
+ System Report | Dalima Sharma | 2601630004
+ Date: Sat Dec  5 12:58:21 UTC 2026
+==============================================
+
+--- CPU ---
+Model : AMD Ryzen 7 170 with Radeon Graphics
+Cores : 16
+
+--- Memory ---
+Total : 7.4Gi
+Used  : 585Mi
+
+--- Top 3 processes by CPU ---
+USER         PID      %CPU   COMMAND
+dalima       1655     300    ps
+root         105      0.0    /usr/lib/systemd/systemd-udevd
+root         1        0.0    /sbin/init
+
+Report generated successfully.
